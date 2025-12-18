@@ -1,7 +1,15 @@
 from django.urls import path
 
-from . import views
+from .views import (
+    get_brands,
+    get_models,
+    get_services,
+    create_booking
+)
 
 urlpatterns = [
-    path("hello/", views.hello, name="hello"),
+    path("brands/", get_brands),
+    path("models/", get_models),
+    path("services/", get_services),
+    path("bookings/", create_booking),
 ]
